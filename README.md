@@ -30,11 +30,6 @@ I use Codex, Claude Code, and Gemini to design features and troubleshoot deploym
 
 For Mio, I test whether different models can tell a plan from a memory. I also track latency and token costs. My regression tests cover BonStock’s drawdown calculations and Private Zone’s journal reflections. I’ve explored running Qwen locally with Ollama.
 
-<picture>
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 940px)" srcset="./assets/codex-activity-mobile.svg">
-  <img src="./assets/codex-activity.svg" alt="Daily token activity reported by Codex. Teal shows relative usage. Gray marks dates with no record.">
-</picture>
-
 ---
 
 🌙 [thyuuga.com](https://thyuuga.com/) · [GCP&nbsp;notes](https://github.com/thyuuga/gcp-ace-notes) · [Contact](https://thyuuga.com/#contact)
