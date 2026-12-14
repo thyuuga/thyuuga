@@ -32,4 +32,4 @@ For Mio, I test whether different models can tell a plan from a memory. I also t
 
 ---
 
-🌙 [thyuuga.com](https://thyuuga.com/) · [GCP&nbsp;notes](https://github.com/thyuuga/gcp-ace-notes) · [Contact](https://thyuuga.com/#contact)
+🌙 [thyuuga.com](https://thyuuga.com/) · [Contact](https://thyuuga.com/#contact)
